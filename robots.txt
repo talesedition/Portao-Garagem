@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://terblin-portoes.vercel.app/sitemap.xml
+Sitemap: https://portoes.terblin.com.br/sitemap.xml
